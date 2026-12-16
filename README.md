@@ -87,6 +87,8 @@ playground/        ← где набираем код: на уроке и сам
 | 4 | Функции и область видимости: записи функций, параметры и `...`, колбэки, рекурсия, `var`/`let`/`const`, поднятие | [конспект](lessons/lesson-04/) · [примеры](lessons/lesson-04/examples/) · [домашка](lessons/lesson-04/homework/) |
 | 5 | Замыкание, объекты: свойства, `?.`, ссылки и копии, методы и `this` | [конспект](lessons/lesson-05/) · [примеры](lessons/lesson-05/examples/) · [домашка](lessons/lesson-05/homework/) |
 | 6 | `call`/`apply`/`bind`, деструктуризация, обход объекта, `??=`, ошибки | [конспект](lessons/lesson-06/) · [примеры](lessons/lesson-06/examples/) · [домашка](lessons/lesson-06/homework/) |
+| 7 | Git: коммит и индекс, дифф, ветки, `fetch`/`pull`, `stash`, откаты | [конспект](lessons/lesson-07/) · [примеры](lessons/lesson-07/examples/) · [домашка](lessons/lesson-07/homework/) |
+| 8 | Git: слияние, конфликт, отклонённый `push`, pull request | [план и словарь](lessons/lesson-08/) |
 
 ## Соглашения в коде методичек
 
