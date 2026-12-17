@@ -90,7 +90,7 @@ playground/        ← где набираем код: на уроке и сам
 | 5 | Замыкание, объекты: свойства, `?.`, ссылки и копии, методы и `this` | [конспект](lessons/lesson-05/) · [примеры](lessons/lesson-05/examples/) · [домашка](lessons/lesson-05/homework/) |
 | 6 | `call`/`apply`/`bind`, деструктуризация, обход объекта, `??=`, ошибки | [конспект](lessons/lesson-06/) · [примеры](lessons/lesson-06/examples/) · [домашка](lessons/lesson-06/homework/) |
 | 7 | Git: коммит и индекс, дифф, ветки, `fetch`/`pull`, `stash`, откаты | [конспект](lessons/lesson-07/) · [примеры](lessons/lesson-07/examples/) · [домашка](lessons/lesson-07/homework/) |
-| 8 | Git: слияние, конфликт, отклонённый `push`, pull request | [план и словарь](lessons/lesson-08/) |
+| 8 | Git: слияние, конфликт, отклонённый `push`, pull request | [конспект](lessons/lesson-08/) · [примеры](lessons/lesson-08/examples/) · [домашка](lessons/lesson-08/homework/) |
 
 ## Соглашения в коде методичек
 
